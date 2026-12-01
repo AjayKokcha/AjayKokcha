@@ -1,6 +1,6 @@
 # Hi, I'm Ajay 👋
 
-**Lead iOS Engineer** at Ayrin Digital, based in Hyderabad, India.
+**Lead Engineer, iOS** at Ayrin Digital, based in Hyderabad, India.
 
 I build and ship iOS apps in Swift and SwiftUI, and I own delivery end to end: client scoping and architecture through to App Store release. Over 9+ years I've shipped 10+ apps across travel, fintech, health and fitness, audio streaming, energy, mobility and government, at both product companies and client-services firms.
 
